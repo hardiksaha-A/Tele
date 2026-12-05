@@ -14,5 +14,21 @@
   "cover": "General",
   "quiz": [],
   "poster": "videos/lesson-2.jpg"
+ },
+ {
+  "id": "lesson-3",
+  "title": "Fundamental Rights",
+  "subject": "Polity",
+  "topic": "Fundamental Rights",
+  "tags": [
+   "polity",
+   "fundamental rights"
+  ],
+  "date": "2026-12-05",
+  "video": "videos/lesson-3.mp4",
+  "notes": [],
+  "cover": "Fundamental Rights",
+  "quiz": [],
+  "poster": "videos/lesson-3.jpg"
  }
 ]

@@ -11,5 +11,18 @@
     ]
    }
   ]
+ },
+ {
+  "id": "upsc",
+  "name": "UPSC",
+  "about": "Civil services and more",
+  "subjects": [
+   {
+    "name": "Polity",
+    "lessons": [
+     "lesson-3"
+    ]
+   }
+  ]
  }
 ]
