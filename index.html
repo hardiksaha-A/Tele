@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>StudyShelf App</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=DM+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <div class="bar">
+    <a id="examSwitch" href="#exams">Choose exam</a>
+    <button id="theme" type="button">Dark mode</button>
+  </div>
+
+  <section id="exams" hidden>
+    <h1>Which exam are you preparing for?</h1>
+    <p>You can change this at any time.</p>
+    <div id="examList" class="exams"></div>
+    <p class="fine">Demo with sample lessons. This site is not affiliated with any exam body.</p>
+  </section>
+
+  <section id="home" hidden>
+    <h1 id="homeTitle">What will you study today?</h1>
+    <p id="examCount"></p>
+    <progress id="examBar" aria-labelledby="examCount"></progress>
+    <a id="resume" class="hero" hidden></a>
+    <h2>Subjects</h2>
+    <div id="subjects" class="subjects"></div>
+    <h2>All lessons</h2>
+    <div id="latest" class="grid"></div>
+  </section>
+
+  <section id="subject" hidden>
+    <a class="back" href="#home">← Home</a>
+    <h1 id="subjectName"></h1>
+    <p id="subjectCount"></p>
+    <progress id="subjectBar" aria-labelledby="subjectCount"></progress>
+    <div id="chapters"></div>
+  </section>
+
+  <section id="search" hidden>
+    <h1>Find a lesson</h1>
+    <label for="query">Search by title, subject or topic</label>
+    <input id="query" type="search" placeholder="Try algebra or force">
+    <div id="chips" class="chips" role="group" aria-label="Filter by subject"></div>
+    <div id="results" class="grid"></div>
+    <p id="none" hidden>No lessons match. Try another word or choose All.</p>
+  </section>
+
+  <section id="saved" hidden>
+    <h1>Saved lessons</h1>
+    <div id="savedList" class="grid"></div>
+    <p id="nosaved">Nothing saved yet. Open a lesson and tap Save. Saved lessons stay in this browser.</p>
+  </section>
+
+  <section id="watch" hidden>
+    <a id="back" class="back" href="#home"></a>
+    <video id="video" controls playsinline preload="metadata"></video>
+    <div class="player-tools">
+      <label for="speed">Speed</label>
+      <select id="speed">
+        <option value="0.75">0.75×</option><option value="1">1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option>
+      </select>
+      <button id="restart" type="button">Start over</button>
+    </div>
+    <h1 id="title"></h1>
+    <p id="meta" class="muted"></p>
+    <div class="actions">
+      <a id="download" class="primary">Download</a>
+      <button id="save" type="button"></button>
+      <button id="done" type="button"></button>
+    </div>
+    <p id="status" role="status"></p>
+    <div class="steps">
+      <button id="prev" type="button">← Previous</button>
+      <button id="next" type="button">Next →</button>
+    </div>
+    <h2 id="notesHead">Study notes</h2>
+    <ol id="notes" class="notes"></ol>
+    <h2 id="quizHead">Quick quiz</h2>
+    <form id="quiz">
+      <div id="questions"></div>
+      <button class="check" type="submit">Check answers</button>
+      <p id="score" role="status"></p>
+    </form>
+    <h2>Related videos</h2>
+    <div id="related" class="grid"></div>
+  </section>
+  <p id="error" role="alert" hidden></p>
+</main>
+<nav aria-label="Main">
+  <a href="#home" data-tab="home">Home</a>
+  <a href="#search" data-tab="search">Search</a>
+  <a href="#saved" data-tab="saved">Saved</a>
+</nav>
+<script src="app.js"></script>
+</body>
+</html>
