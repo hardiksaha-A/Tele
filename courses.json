@@ -1,1 +1,15 @@
-[]
+[
+ {
+  "id": "neet",
+  "name": "NEET",
+  "about": "Medical entrance",
+  "subjects": [
+   {
+    "name": "Biology",
+    "lessons": [
+     "lesson-2"
+    ]
+   }
+  ]
+ }
+]
